@@ -1,0 +1,47 @@
+{
+  "manifest_version": 3,
+  "name": "Akari Labs — FB Group Leads Collector",
+  "short_name": "Akari FB Leads",
+  "version": "1.0.0",
+  "description": "Collect Facebook Group membership question answers across all 7 Akari Labs job boards into one central master table.",
+  "permissions": ["storage", "alarms", "activeTab"],
+  "host_permissions": [
+    "https://www.facebook.com/*",
+    "https://web.facebook.com/*",
+    "https://m.facebook.com/*",
+    "https://akarilabs.io/*",
+    "https://www.akarilabs.io/*",
+    "http://localhost:3000/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.facebook.com/*",
+        "https://web.facebook.com/*",
+        "https://m.facebook.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Akari Labs FB Group Collector",
+    "default_popup": "popup/index.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  }
+}

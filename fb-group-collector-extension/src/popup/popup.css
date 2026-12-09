@@ -1,0 +1,265 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 396px;
+  min-height: 480px;
+  background: #06100c;
+  color: #eef1e6;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.pop-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  background: #0d1d16;
+  border-bottom: 1px solid rgba(212, 236, 200, 0.14);
+}
+
+.pop-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pop-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 999px;
+  background: #4be6b4;
+  box-shadow: 0 0 10px rgba(75, 230, 180, 0.65);
+}
+
+.pop-title {
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.pop-sub {
+  font-size: 11px;
+  color: #83947f;
+}
+
+.pop-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  background: #0a1611;
+  border-bottom: 1px solid rgba(212, 236, 200, 0.12);
+}
+
+.pop-tab {
+  background: none;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  color: #9eaa95;
+  padding: 9px 6px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.pop-tab.active {
+  color: #4be6b4;
+  border-bottom-color: #4be6b4;
+  background: rgba(75, 230, 180, 0.06);
+}
+
+.pop-body {
+  padding: 12px 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.pop-card {
+  background: #0d1b15;
+  border: 1px solid rgba(212, 236, 200, 0.13);
+  border-radius: 11px;
+  padding: 11px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.pop-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.pop-stat {
+  background: #0d1b15;
+  border: 1px solid rgba(212, 236, 200, 0.12);
+  border-radius: 10px;
+  padding: 9px;
+  text-align: center;
+}
+
+.pop-stat-val {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.pop-stat-lbl {
+  font-size: 10.5px;
+  color: #83947f;
+}
+
+.pop-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pop-btn {
+  flex: 1;
+  height: 33px;
+  border-radius: 8px;
+  border: 1px solid rgba(212, 236, 200, 0.22);
+  background: #142a20;
+  color: #eef1e6;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0 10px;
+}
+
+.pop-btn:hover {
+  background: #1a372a;
+}
+
+.pop-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pop-btn-primary {
+  background: #4be6b4;
+  color: #06130d;
+  border-color: transparent;
+}
+
+.pop-btn-primary:hover {
+  background: #6df0c5;
+}
+
+.pop-btn-gold {
+  background: rgba(235, 199, 127, 0.16);
+  color: #ebc77f;
+  border-color: rgba(235, 199, 127, 0.35);
+}
+
+.pop-input,
+.pop-select {
+  width: 100%;
+  height: 32px;
+  background: #06100c;
+  color: #eef1e6;
+  border: 1px solid rgba(212, 236, 200, 0.22);
+  border-radius: 8px;
+  padding: 0 10px;
+  font-size: 12px;
+  outline: none;
+}
+
+.pop-input:focus,
+.pop-select:focus {
+  border-color: #4be6b4;
+}
+
+.pop-label {
+  display: block;
+  font-size: 11.5px;
+  color: #bcc7b3;
+  margin-bottom: 4px;
+  font-weight: 500;
+}
+
+.pop-notice {
+  padding: 8px 10px;
+  border-radius: 8px;
+  font-size: 11.5px;
+  border: 1px solid;
+}
+
+.pop-notice-ok {
+  background: rgba(75, 230, 180, 0.12);
+  border-color: rgba(75, 230, 180, 0.32);
+  color: #bbf7d0;
+}
+
+.pop-notice-err {
+  background: rgba(251, 113, 133, 0.14);
+  border-color: rgba(251, 113, 133, 0.35);
+  color: #fecdd3;
+}
+
+.pop-lead-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-height: 205px;
+  overflow-y: auto;
+}
+
+.pop-lead-item {
+  background: #06100c;
+  border: 1px solid rgba(212, 236, 200, 0.1);
+  border-radius: 8px;
+  padding: 8px 9px;
+}
+
+.pop-lead-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.pop-lead-sub {
+  font-size: 11px;
+  color: #83947f;
+  margin-top: 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.pop-badge {
+  font-size: 10px;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.pop-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 5px 0;
+  font-size: 12px;
+  color: #d6dfd0;
+  cursor: pointer;
+}
+
+.pop-group-item {
+  background: #06100c;
+  border: 1px solid rgba(212, 236, 200, 0.12);
+  border-radius: 9px;
+  padding: 9px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
