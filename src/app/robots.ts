@@ -9,6 +9,6 @@ export default function robots(): MetadataRoute.Robots {
                 disallow: ["/admin", "/api"],
             },
         ],
-        sitemap: "https://akarilabs.io/sitemap.xml",
+        sitemap: "https://akarilabs.net/sitemap.xml",
     };
 }

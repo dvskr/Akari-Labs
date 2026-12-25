@@ -6,7 +6,7 @@ export const JOB_BOARDS = [
   { id: "pa", label: "PA Jobs Hub", shortLabel: "PA", domain: "pajobshub.com", color: "#38BDF8" },
   { id: "slp", label: "SLP Jobs Hub", shortLabel: "SLP", domain: "slpjobshub.com", color: "#FB7185" },
   { id: "therapist", label: "Therapist Jobs Hub", shortLabel: "Therapist", domain: "therapistjobshub.com", color: "#EBC77F" },
-  { id: "other", label: "Unassigned / Other", shortLabel: "Other", domain: "akarilabs.io", color: "#94A3B8" },
+  { id: "other", label: "Unassigned / Other", shortLabel: "Other", domain: "akarilabs.net", color: "#94A3B8" },
 ] as const;
 
 export type JobBoardId = (typeof JOB_BOARDS)[number]["id"];
@@ -115,7 +115,7 @@ export interface ExtensionSettings {
 }
 
 export const DEFAULT_SETTINGS: ExtensionSettings = {
-  apiBaseUrl: "https://akarilabs.io",
+  apiBaseUrl: "https://akarilabs.net",
   apiSecret: "",
   autoCaptureOnApprove: true,
   autoCaptureOnApproveAll: true,

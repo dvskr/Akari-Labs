@@ -122,6 +122,9 @@ export function buildCorsHeaders(request: Request): Record<string, string> {
     origin.startsWith("chrome-extension://") ||
     origin.startsWith("http://localhost:") ||
     origin.startsWith("http://127.0.0.1:") ||
+    origin === "https://akarilabs.net" ||
+    origin === "https://www.akarilabs.net" ||
+    // the old domain, until it expires
     origin === "https://akarilabs.io" ||
     origin === "https://www.akarilabs.io";
 

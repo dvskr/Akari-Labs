@@ -57,7 +57,7 @@ export const JOB_BOARDS = [
     id: "other",
     label: "Unassigned / Other",
     shortLabel: "Other",
-    domain: "akarilabs.io",
+    domain: "akarilabs.net",
     color: "#94A3B8",
   },
 ] as const;

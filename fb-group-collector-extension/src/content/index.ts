@@ -240,7 +240,7 @@ async function mountForCurrentPage(): Promise<void> {
           }
         },
         onOpenDashboard: () => {
-          const base = (settingsCache?.apiBaseUrl || "https://akarilabs.io").replace(/\/+$/, "");
+          const base = (settingsCache?.apiBaseUrl || "https://akarilabs.net").replace(/\/+$/, "");
           window.open(`${base}/admin/fb-leads`, "_blank", "noopener,noreferrer");
         },
       }

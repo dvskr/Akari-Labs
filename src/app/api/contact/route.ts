@@ -88,7 +88,7 @@ export async function POST(request: Request) {
           allowed_mentions: { parse: [] },
           embeds: [
             {
-              title: "New message from akarilabs.io",
+              title: "New message from akarilabs.net",
               color: 0xebc77f,
               fields: [
                 { name: "Name", value: name.slice(0, 256), inline: true },

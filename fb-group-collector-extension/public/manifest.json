@@ -9,6 +9,8 @@
     "https://www.facebook.com/*",
     "https://web.facebook.com/*",
     "https://m.facebook.com/*",
+    "https://akarilabs.net/*",
+    "https://www.akarilabs.net/*",
     "https://akarilabs.io/*",
     "https://www.akarilabs.io/*",
     "http://localhost:3000/*"

@@ -1,4 +1,4 @@
-# akarilabs.io
+# akarilabs.net
 
 The site of Akari Labs: one page that shows every product we build and run, from the job boards and the
 job search inside ChatGPT and Claude to Tetsu, the workout app.

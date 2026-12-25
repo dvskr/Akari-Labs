@@ -14,11 +14,11 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   title: "Akari Labs",
   description: DESCRIPTION,
-  metadataBase: new URL("https://akarilabs.io"),
+  metadataBase: new URL("https://akarilabs.net"),
   openGraph: {
     title: "Akari Labs: we build and run focused products",
     description: DESCRIPTION,
-    url: "https://akarilabs.io",
+    url: "https://akarilabs.net",
     siteName: "Akari Labs",
     images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Akari Labs: a ring of clay islands, one for each product" }],
     locale: "en_US",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     images: ["/og-image.jpg"],
   },
   alternates: {
-    canonical: "https://akarilabs.io",
+    canonical: "https://akarilabs.net",
   },
 };
 

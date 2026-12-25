@@ -232,7 +232,7 @@ export default function App() {
   }
 
   function openMasterTable() {
-    const base = (settings.apiBaseUrl || "https://akarilabs.io").replace(/\/+$/, "");
+    const base = (settings.apiBaseUrl || "https://akarilabs.net").replace(/\/+$/, "");
     chrome.tabs.create({ url: `${base}/admin/fb-leads` });
   }
 
@@ -485,7 +485,7 @@ export default function App() {
               <input
                 id="api-url"
                 className="pop-input"
-                placeholder="https://akarilabs.io"
+                placeholder="https://akarilabs.net"
                 value={settings.apiBaseUrl}
                 onChange={(e) => setSettings((s) => ({ ...s, apiBaseUrl: e.target.value }))}
               />
